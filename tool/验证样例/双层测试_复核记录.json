@@ -1,0 +1,355 @@
+{
+  "status": "自动候选，需人工核查",
+  "source": "rotation.las",
+  "levelsLocalMeters": [
+    0.014,
+    3.014
+  ],
+  "sourceOrigin": [
+    419999.998,
+    3099996.649,
+    399.986
+  ],
+  "metersPerSourceUnit": 1.0,
+  "split": {
+    "fit": 334329,
+    "validation": 71642,
+    "independentCheck": 71643
+  },
+  "metric": "in-band face distance P50/P90, meters; excludes missing parts",
+  "walls": [
+    {
+      "wall": "L1-W001",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.005058595893772028,
+            0.02091134769085073
+          ],
+          "candidate_m": [
+            0.004269311048619872,
+            0.018982198901205796
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.004269311048619872,
+            0.018982198901205796
+          ],
+          "candidate_m": [
+            0.003574218987708544,
+            0.01819517545496131
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.004966510126966013,
+        0.020246131869268193
+      ],
+      "blindProposal_m": [
+        0.0035437629907101587,
+        0.01580282687306499
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W002",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.004799939831888855,
+            0.01099851914113594
+          ],
+          "candidate_m": [
+            0.004272072934489864,
+            0.009808482965293106
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.004272072934489864,
+            0.009808482965293106
+          ],
+          "candidate_m": [
+            0.003961424317521235,
+            0.009008307300533435
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.004721740853227199,
+        0.010771961842286654
+      ],
+      "blindProposal_m": [
+        0.003978586727277272,
+        0.008875591896435725
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W003",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.005179784185747466,
+            0.01302574947858528
+          ],
+          "candidate_m": [
+            0.004176754260749698,
+            0.0110468793122953
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.004176754260749698,
+            0.0110468793122953
+          ],
+          "candidate_m": [
+            0.003346799790450659,
+            0.009421941181528549
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.005111831891086077,
+        0.01301757657398497
+      ],
+      "blindProposal_m": [
+        0.0033038023707088193,
+        0.009481196866593163
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W004",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.004651322855303369,
+            0.009739475573086447
+          ],
+          "candidate_m": [
+            0.004783434902841274,
+            0.009624767939660144
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.004651322855303369,
+            0.009739475573086447
+          ],
+          "candidate_m": [
+            0.005019674561700091,
+            0.01003847278507903
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.004565465522995889,
+        0.009979393775134215
+      ],
+      "blindProposal_m": [
+        0.004565465522995889,
+        0.009979393775134215
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W005",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.005572717201207583,
+            0.023772422352287922
+          ],
+          "candidate_m": [
+            0.004321199022089689,
+            0.023941958371669226
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.005572717201207583,
+            0.023772422352287922
+          ],
+          "candidate_m": [
+            0.003328204242524946,
+            0.024037926435066113
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.005623563932246875,
+        0.02479744233598687
+      ],
+      "blindProposal_m": [
+        0.005623563932246875,
+        0.02479744233598687
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W006",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.004874423237937527,
+            0.010381127381744551
+          ],
+          "candidate_m": [
+            0.004374953173825963,
+            0.009423546011696794
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.004374953173825963,
+            0.009423546011696794
+          ],
+          "candidate_m": [
+            0.004067867168467113,
+            0.008858064663259484
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.00484551168104097,
+        0.010323939306288825
+      ],
+      "blindProposal_m": [
+        0.004157911825840708,
+        0.008840584742591187
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W007",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.0053116384387725465,
+            0.016397001708308868
+          ],
+          "candidate_m": [
+            0.004251768195084039,
+            0.015305019833573423
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.004251768195084039,
+            0.015305019833573423
+          ],
+          "candidate_m": [
+            0.003365063428957882,
+            0.015042734496931984
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.005100177750993723,
+        0.015871445735744418
+      ],
+      "blindProposal_m": [
+        0.0032290843325091974,
+        0.012957665760884671
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W008",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.0045440757287248945,
+            0.01008317007618602
+          ],
+          "candidate_m": [
+            0.0049186893514124586,
+            0.009805830027121073
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.0049186893514124586,
+            0.009805830027121073
+          ],
+          "candidate_m": [
+            0.005391100218924499,
+            0.010435967967961896
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.004653146065326685,
+        0.01009184474074728
+      ],
+      "blindProposal_m": [
+        0.005016481818025886,
+        0.009880424565310684
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    }
+  ],
+  "vision": {
+    "model": "mock-vision",
+    "candidate": "smooth",
+    "reason": "local integration test"
+  }
+}

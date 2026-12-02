@@ -1,0 +1,2278 @@
+{
+  "status": "自动候选，需人工核查",
+  "source": "small.las",
+  "levelsLocalMeters": [
+    -0.095,
+    3.585
+  ],
+  "sourceOrigin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "metersPerSourceUnit": 1.0,
+  "split": {
+    "fit": 454531,
+    "validation": 97399,
+    "independentCheck": 97400
+  },
+  "metric": "in-band face distance P50/P90, meters; excludes missing parts",
+  "walls": [
+    {
+      "wall": "L1-W001",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.02874126075932594,
+            0.07559193637143338
+          ],
+          "candidate_m": [
+            0.026666472409156067,
+            0.07469704370790496
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.026666472409156067,
+            0.07469704370790496
+          ],
+          "candidate_m": [
+            0.02520301548045184,
+            0.0744889239698078
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.029049725814633554,
+        0.07429776518000793
+      ],
+      "blindProposal_m": [
+        0.02556714716589528,
+        0.07324434197177218
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W002",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.01411896842271795,
+            0.04820278032840513
+          ],
+          "candidate_m": [
+            0.01213421205121375,
+            0.047446808946225605
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.01213421205121375,
+            0.047446808946225605
+          ],
+          "candidate_m": [
+            0.011594462008035244,
+            0.047352340333178186
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.014222898232532467,
+        0.05157158643191884
+      ],
+      "blindProposal_m": [
+        0.011994095009958345,
+        0.05133939551562765
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L1-W003",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.014283288172657026,
+            0.05921603448417812
+          ],
+          "candidate_m": [
+            0.012893915188621981,
+            0.05778546830499651
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.012893915188621981,
+            0.05778546830499651
+          ],
+          "candidate_m": [
+            0.012515989698488541,
+            0.05580311169417533
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.01493616038394063,
+        0.06122254946843111
+      ],
+      "blindProposal_m": [
+        0.012723487164512784,
+        0.05805008949067425
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W004",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.0407784386856916,
+            0.08185645636196517
+          ],
+          "candidate_m": [
+            0.039208325867033086,
+            0.08010089238162332
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.039208325867033086,
+            0.08010089238162332
+          ],
+          "candidate_m": [
+            0.03855804785156152,
+            0.08061981848639885
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.040206627415379594,
+        0.08258900311642445
+      ],
+      "blindProposal_m": [
+        0.03876935970045563,
+        0.08074558449884038
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L1-W005",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.024096798672491843,
+            0.07482066784319193
+          ],
+          "candidate_m": [
+            0.024066118083364393,
+            0.07552146570556066
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.024096798672491843,
+            0.07482066784319193
+          ],
+          "candidate_m": [
+            0.024197208534878105,
+            0.07621062197168364
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.02736474958558109,
+        0.07269384620402561
+      ],
+      "blindProposal_m": [
+        0.02736474958558109,
+        0.07269384620402561
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L1-W006",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.03039384440027091,
+            0.08562514004787482
+          ],
+          "candidate_m": [
+            0.029524978281299546,
+            0.08384278029779384
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.029524978281299546,
+            0.08384278029779384
+          ],
+          "candidate_m": [
+            0.02971129653531418,
+            0.08363445066355045
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03037066991280573,
+        0.08301864893145079
+      ],
+      "blindProposal_m": [
+        0.029409695000039513,
+        0.08093079324506447
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W007",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.02709026313250907,
+            0.08866310270079139
+          ],
+          "candidate_m": [
+            0.0278768934963418,
+            0.0829030465207248
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.0278768934963418,
+            0.0829030465207248
+          ],
+          "candidate_m": [
+            0.02941716043984803,
+            0.0775768244485306
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.028010242880014025,
+        0.09212018165441184
+      ],
+      "blindProposal_m": [
+        0.028104448770344122,
+        0.08774840746645413
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L1-W008",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.025899980506948125,
+            0.07915387463852051
+          ],
+          "candidate_m": [
+            0.023901885689859327,
+            0.07809507059444533
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.023901885689859327,
+            0.07809507059444533
+          ],
+          "candidate_m": [
+            0.02248844656991161,
+            0.07906121019366825
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.02405242822595356,
+        0.07777023303526921
+      ],
+      "blindProposal_m": [
+        0.021160711672315216,
+        0.07642507578331101
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L1-W009",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.03459459317864914,
+            0.06890122790816292
+          ],
+          "candidate_m": [
+            0.03673087584753683,
+            0.06505907297713584
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.03459459317864914,
+            0.06890122790816292
+          ],
+          "candidate_m": [
+            0.03670438241988969,
+            0.06296450173351209
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03254424151793411,
+        0.06273996885708491
+      ],
+      "blindProposal_m": [
+        0.03254424151793411,
+        0.06273996885708491
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L1-W010",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.02561312970308875,
+            0.0704937162397091
+          ],
+          "candidate_m": [
+            0.02482377527349626,
+            0.0700521520063089
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.02482377527349626,
+            0.0700521520063089
+          ],
+          "candidate_m": [
+            0.023933408956568758,
+            0.06935299310443327
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.025772496004740516,
+        0.07470832311921036
+      ],
+      "blindProposal_m": [
+        0.02472815340142516,
+        0.07459603450792009
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W011",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.010844599292296635,
+            0.03673444065954756
+          ],
+          "candidate_m": [
+            0.011099196985594013,
+            0.036000600049340734
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.011099196985594013,
+            0.036000600049340734
+          ],
+          "candidate_m": [
+            0.01100930103470542,
+            0.03570718876934679
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.010843151934123128,
+        0.037710925328925865
+      ],
+      "blindProposal_m": [
+        0.011139262421166078,
+        0.03662800834216065
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W012",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.03909651484569199,
+            0.08265869070010279
+          ],
+          "candidate_m": [
+            0.039512734828306265,
+            0.08272409249047168
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.03909651484569199,
+            0.08265869070010279
+          ],
+          "candidate_m": [
+            0.03997048187367877,
+            0.08293785142257233
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03755290111141574,
+        0.08041751636257603
+      ],
+      "blindProposal_m": [
+        0.03755290111141574,
+        0.08041751636257603
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L1-W013",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.03044066040651623,
+            0.07095566380520063
+          ],
+          "candidate_m": [
+            0.030485565740530074,
+            0.07041868236218944
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.030485565740530074,
+            0.07041868236218944
+          ],
+          "candidate_m": [
+            0.030988930535339312,
+            0.07028710283814056
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.032504187755704225,
+        0.0733553072272933
+      ],
+      "blindProposal_m": [
+        0.03214092374384395,
+        0.07343361766691808
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L1-W014",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.008989038027866474,
+            0.04174321464908574
+          ],
+          "candidate_m": [
+            0.008989773730559768,
+            0.041787419563955715
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.008989038027866474,
+            0.04174321464908574
+          ],
+          "candidate_m": [
+            0.009012660042213797,
+            0.041831624478825685
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.008896150440476733,
+        0.03433458052566487
+      ],
+      "blindProposal_m": [
+        0.008896150440476733,
+        0.03433458052566487
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L1-W015",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.00646020143329589,
+            0.021794015285105807
+          ],
+          "candidate_m": [
+            0.006375939265224056,
+            0.022269036530852482
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.00646020143329589,
+            0.021794015285105807
+          ],
+          "candidate_m": [
+            0.00631437792442718,
+            0.022516167256110626
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.006080591883546734,
+        0.021801561473636384
+      ],
+      "blindProposal_m": [
+        0.006080591883546734,
+        0.021801561473636384
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L1-W016",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.025473890821157856,
+            0.06262494750930007
+          ],
+          "candidate_m": [
+            0.02551598047341069,
+            0.06163722115542123
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.02551598047341069,
+            0.06163722115542123
+          ],
+          "candidate_m": [
+            0.026223356363499845,
+            0.0612655144739108
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.023151361128873484,
+        0.0628115648556344
+      ],
+      "blindProposal_m": [
+        0.02386346147135303,
+        0.060266550913641276
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W017",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.016599571517331033,
+            0.04762138683093024
+          ],
+          "candidate_m": [
+            0.013446418453377114,
+            0.0483660737074216
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.016599571517331033,
+            0.04762138683093024
+          ],
+          "candidate_m": [
+            0.010370527059632546,
+            0.050662753784633724
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.01622888561720859,
+        0.04581747545369422
+      ],
+      "blindProposal_m": [
+        0.01622888561720859,
+        0.04581747545369422
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L1-W018",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.011189821938335068,
+            0.05265379973119273
+          ],
+          "candidate_m": [
+            0.011200147189742968,
+            0.05221082841351724
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.011200147189742968,
+            0.05221082841351724
+          ],
+          "candidate_m": [
+            0.011053269349507122,
+            0.05114452850357209
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.01101762881888612,
+        0.05009318918906607
+      ],
+      "blindProposal_m": [
+        0.010991073471642928,
+        0.04945460524581878
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L1-W019",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.04131506815771513,
+            0.07658060592174101
+          ],
+          "candidate_m": [
+            0.0412508265608474,
+            0.07576708239775976
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.0412508265608474,
+            0.07576708239775976
+          ],
+          "candidate_m": [
+            0.04106179762879776,
+            0.07597234420950795
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.04259913086411933,
+        0.0759389886316495
+      ],
+      "blindProposal_m": [
+        0.042923077747287264,
+        0.07595493126878021
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L1-W020",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.008826617949010816,
+            0.023854301214086382
+          ],
+          "candidate_m": [
+            0.007455266356391284,
+            0.022738701375349796
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.007455266356391284,
+            0.022738701375349796
+          ],
+          "candidate_m": [
+            0.007726002445688761,
+            0.02295704545817532
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.008564208027091232,
+        0.023987790823076602
+      ],
+      "blindProposal_m": [
+        0.007393686913833534,
+        0.022515977079764306
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L2-W021",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.03778331236041493,
+            0.07872511278916922
+          ],
+          "candidate_m": [
+            0.035410279074094414,
+            0.07502290049777907
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.035410279074094414,
+            0.07502290049777907
+          ],
+          "candidate_m": [
+            0.03225487485595252,
+            0.07414078292044472
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03882785386767443,
+        0.0803246508109631
+      ],
+      "blindProposal_m": [
+        0.03300427335249384,
+        0.0750272176115956
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W022",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.03650325744878821,
+            0.0801977001907054
+          ],
+          "candidate_m": [
+            0.03487375554615151,
+            0.0761002338084986
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.03487375554615151,
+            0.0761002338084986
+          ],
+          "candidate_m": [
+            0.03344775958261091,
+            0.07253879239424874
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03625388068089038,
+        0.07996527378478106
+      ],
+      "blindProposal_m": [
+        0.03292287704289809,
+        0.07338423213437993
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W023",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.03628823448373639,
+            0.07726330768775076
+          ],
+          "candidate_m": [
+            0.0320157221570264,
+            0.07058433942359504
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.0320157221570264,
+            0.07058433942359504
+          ],
+          "candidate_m": [
+            0.03147863674602903,
+            0.07071690496060913
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03615222215427119,
+        0.07199315985758144
+      ],
+      "blindProposal_m": [
+        0.031646010106902156,
+        0.06648469101815693
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L2-W024",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.028905246488336207,
+            0.07507384725525668
+          ],
+          "candidate_m": [
+            0.027900060900603693,
+            0.07575829655175464
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.028905246488336207,
+            0.07507384725525668
+          ],
+          "candidate_m": [
+            0.027610596044067806,
+            0.075122794531289
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.02869562322733031,
+        0.07394877840912846
+      ],
+      "blindProposal_m": [
+        0.02869562322733031,
+        0.07394877840912846
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W025",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.036325750578763055,
+            0.08403771189551797
+          ],
+          "candidate_m": [
+            0.035185457009961174,
+            0.08003365143125048
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.035185457009961174,
+            0.08003365143125048
+          ],
+          "candidate_m": [
+            0.03384826006084386,
+            0.07979345922876985
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03534497527803637,
+        0.08322516956485104
+      ],
+      "blindProposal_m": [
+        0.033692176373685066,
+        0.07930181137801422
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W026",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.035389711143681064,
+            0.08173164220789453
+          ],
+          "candidate_m": [
+            0.034920952625130466,
+            0.07953439047750331
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.034920952625130466,
+            0.07953439047750331
+          ],
+          "candidate_m": [
+            0.03457889862414468,
+            0.0789642950910761
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03482501899689583,
+        0.08040849891706747
+      ],
+      "blindProposal_m": [
+        0.03371009493204763,
+        0.0784545937965626
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W027",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.010949811621319978,
+            0.0558066458986031
+          ],
+          "candidate_m": [
+            0.00996138712411065,
+            0.056334666760613925
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.010949811621319978,
+            0.0558066458986031
+          ],
+          "candidate_m": [
+            0.009347588163336262,
+            0.05645089026569529
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.011453675052466137,
+        0.05810028481715784
+      ],
+      "blindProposal_m": [
+        0.011453675052466137,
+        0.05810028481715784
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W028",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.009912509521343867,
+            0.05725028199106198
+          ],
+          "candidate_m": [
+            0.009648260274412715,
+            0.057093604072049886
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.009912509521343867,
+            0.05725028199106198
+          ],
+          "candidate_m": [
+            0.009493844241450342,
+            0.0556174899014978
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.009738252206721528,
+        0.05636602555728602
+      ],
+      "blindProposal_m": [
+        0.009703517012160143,
+        0.053060265825597495
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W029",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.03169406493542652,
+            0.07289577232495047
+          ],
+          "candidate_m": [
+            0.03006644572405897,
+            0.06977987162237476
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.03006644572405897,
+            0.06977987162237476
+          ],
+          "candidate_m": [
+            0.02830845668468063,
+            0.06753964868646752
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03309279005500383,
+        0.07280451597910494
+      ],
+      "blindProposal_m": [
+        0.02785819392233395,
+        0.0670694615318717
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W030",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.028783635265365766,
+            0.07634453027912365
+          ],
+          "candidate_m": [
+            0.026385814730869074,
+            0.07517471323733632
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.026385814730869074,
+            0.07517471323733632
+          ],
+          "candidate_m": [
+            0.024401203640324155,
+            0.07348203600839326
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.027564579638607575,
+        0.07556410543651944
+      ],
+      "blindProposal_m": [
+        0.023135843449018527,
+        0.07141362579394134
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W031",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.026922812137490308,
+            0.0659837022286453
+          ],
+          "candidate_m": [
+            0.026391231580085737,
+            0.06359618907164412
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.026391231580085737,
+            0.06359618907164412
+          ],
+          "candidate_m": [
+            0.026699607119690105,
+            0.06158884995069704
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.025887718987563688,
+        0.06485904921001577
+      ],
+      "blindProposal_m": [
+        0.026065955562934173,
+        0.059369127455755566
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W032",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.03563459815032635,
+            0.07849769113895763
+          ],
+          "candidate_m": [
+            0.033076564772528835,
+            0.07461680347143541
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.033076564772528835,
+            0.07461680347143541
+          ],
+          "candidate_m": [
+            0.03143514570329499,
+            0.07375784278134624
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03584353582259581,
+        0.07708186110141456
+      ],
+      "blindProposal_m": [
+        0.032176622952506305,
+        0.07640428829721
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W033",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.03317568836059567,
+            0.07086696897586514
+          ],
+          "candidate_m": [
+            0.029011740390374213,
+            0.06585362729254753
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.029011740390374213,
+            0.06585362729254753
+          ],
+          "candidate_m": [
+            0.02621106545124327,
+            0.06017856439399162
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03597500874795806,
+        0.07174235159921928
+      ],
+      "blindProposal_m": [
+        0.02578652089877352,
+        0.06070505262490239
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W034",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.027736724223113685,
+            0.07209368861304921
+          ],
+          "candidate_m": [
+            0.027023347211477384,
+            0.06851119056763474
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.027023347211477384,
+            0.06851119056763474
+          ],
+          "candidate_m": [
+            0.02617610840682324,
+            0.06535819670236444
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.02869945218669799,
+        0.06906463241398697
+      ],
+      "blindProposal_m": [
+        0.025870720666849163,
+        0.06216877844384769
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W035",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.011253888781914384,
+            0.0513555493929738
+          ],
+          "candidate_m": [
+            0.011312482560546167,
+            0.050412617350006836
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.011312482560546167,
+            0.050412617350006836
+          ],
+          "candidate_m": [
+            0.011348017342710268,
+            0.048980623212832364
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.012103168131534045,
+        0.05144276040102538
+      ],
+      "blindProposal_m": [
+        0.012142197127917361,
+        0.04788905359200623
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W036",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.021226116045836976,
+            0.06717695278796965
+          ],
+          "candidate_m": [
+            0.021159173402331498,
+            0.0676563343697111
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.021226116045836976,
+            0.06717695278796965
+          ],
+          "candidate_m": [
+            0.020887813814516994,
+            0.06766581820145923
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.022158046084292393,
+        0.07288083971284547
+      ],
+      "blindProposal_m": [
+        0.022158046084292393,
+        0.07288083971284547
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W037",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.04500511413813224,
+            0.08217071095533085
+          ],
+          "candidate_m": [
+            0.04466762584967643,
+            0.08219431176145026
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.04500511413813224,
+            0.08217071095533085
+          ],
+          "candidate_m": [
+            0.04409290112402644,
+            0.0828638374387827
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.045914148433074065,
+        0.08170576248995816
+      ],
+      "blindProposal_m": [
+        0.045914148433074065,
+        0.08170576248995816
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W038",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.034172194368089326,
+            0.0770480344555679
+          ],
+          "candidate_m": [
+            0.034432472125719565,
+            0.07683103471723543
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.034432472125719565,
+            0.07683103471723543
+          ],
+          "candidate_m": [
+            0.034202986664647696,
+            0.07658625762599947
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03392298479473135,
+        0.07732305931797041
+      ],
+      "blindProposal_m": [
+        0.0330095429276561,
+        0.07631515298376948
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W039",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.04365523790074266,
+            0.08159951751207185
+          ],
+          "candidate_m": [
+            0.043777692127984255,
+            0.0821867300992914
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.04365523790074266,
+            0.08159951751207185
+          ],
+          "candidate_m": [
+            0.04390000898896365,
+            0.08252020264389051
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.042899107318569024,
+        0.08376807241588242
+      ],
+      "blindProposal_m": [
+        0.042899107318569024,
+        0.08376807241588242
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W040",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.047029487512349755,
+            0.08670499817545749
+          ],
+          "candidate_m": [
+            0.04668247726600406,
+            0.08711939054374247
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.047029487512349755,
+            0.08670499817545749
+          ],
+          "candidate_m": [
+            0.04505070184515897,
+            0.08803173528111063
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.04011528180469509,
+        0.08467084216564251
+      ],
+      "blindProposal_m": [
+        0.04011528180469509,
+        0.08467084216564251
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W041",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.03519070938554508,
+            0.07143944451224175
+          ],
+          "candidate_m": [
+            0.03490809077841156,
+            0.07141932851481608
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.03519070938554508,
+            0.07143944451224175
+          ],
+          "candidate_m": [
+            0.03490501288697845,
+            0.07126795651570847
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03883172075404251,
+        0.08175125376563637
+      ],
+      "blindProposal_m": [
+        0.03883172075404251,
+        0.08175125376563637
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W042",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.043144919868764106,
+            0.08469476631835046
+          ],
+          "candidate_m": [
+            0.04091236193765163,
+            0.08329388697122175
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.04091236193765163,
+            0.08329388697122175
+          ],
+          "candidate_m": [
+            0.04090803832404827,
+            0.0842348682807596
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.04165815283349898,
+        0.08243840647269093
+      ],
+      "blindProposal_m": [
+        0.04207066477575012,
+        0.08345233289909494
+      ],
+      "rollback": true,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W043",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.04518449763298435,
+            0.08243367278860073
+          ],
+          "candidate_m": [
+            0.044145789743885985,
+            0.08184649555748082
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.044145789743885985,
+            0.08184649555748082
+          ],
+          "candidate_m": [
+            0.043142609145913835,
+            0.08594165358446691
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.04734945529259066,
+        0.08256477519701652
+      ],
+      "blindProposal_m": [
+        0.04596585605438968,
+        0.08312289632565283
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L2-W044",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.028923769223567902,
+            0.0618419470876801
+          ],
+          "candidate_m": [
+            0.029165300454276094,
+            0.06101710943502971
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.029165300454276094,
+            0.06101710943502971
+          ],
+          "candidate_m": [
+            0.028925168585678198,
+            0.062104316227996746
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.027098516362753317,
+        0.06225794381707085
+      ],
+      "blindProposal_m": [
+        0.027298049632657112,
+        0.061124143582833954
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L2-W045",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.02363086048857517,
+            0.07646698245766699
+          ],
+          "candidate_m": [
+            0.023835057723024418,
+            0.07477992840419183
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.023835057723024418,
+            0.07477992840419183
+          ],
+          "candidate_m": [
+            0.024372606039739203,
+            0.07544660651007869
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.022387024891239976,
+        0.07089341260748071
+      ],
+      "blindProposal_m": [
+        0.022417172143516517,
+        0.07063663644911178
+      ],
+      "rollback": false,
+      "exported": "balanced"
+    },
+    {
+      "wall": "L2-W046",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.04079353427897982,
+            0.08478694726750803
+          ],
+          "candidate_m": [
+            0.039051864684522236,
+            0.08579396049597832
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.04079353427897982,
+            0.08478694726750803
+          ],
+          "candidate_m": [
+            0.03723716346287273,
+            0.08740737709379882
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03873470928801853,
+        0.08435445906406584
+      ],
+      "blindProposal_m": [
+        0.03873470928801853,
+        0.08435445906406584
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W047",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.03627361899214791,
+            0.08713839397444241
+          ],
+          "candidate_m": [
+            0.0366089294779044,
+            0.08684865578782365
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.0366089294779044,
+            0.08684865578782365
+          ],
+          "candidate_m": [
+            0.036442800363760804,
+            0.08658706704728797
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.03537419361165417,
+        0.0781131962237448
+      ],
+      "blindProposal_m": [
+        0.03593769290912873,
+        0.07874993592480614
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W048",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.0263969772890921,
+            0.0658557566839483
+          ],
+          "candidate_m": [
+            0.02632400304836777,
+            0.06572555184218407
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.0263969772890921,
+            0.0658557566839483
+          ],
+          "candidate_m": [
+            0.026376840314056654,
+            0.06557599004096046
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.02681852819080882,
+        0.06796359640107656
+      ],
+      "blindProposal_m": [
+        0.026546171379421765,
+        0.06780195747758619
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W049",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.011965460272512145,
+            0.042865409176043576
+          ],
+          "candidate_m": [
+            0.012239609722691846,
+            0.0436754814251446
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.011965460272512145,
+            0.042865409176043576
+          ],
+          "candidate_m": [
+            0.012779080023157204,
+            0.042964722326714354
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.012712633211861727,
+        0.03842407949138398
+      ],
+      "blindProposal_m": [
+        0.012712633211861727,
+        0.03842407949138398
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W050",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.02396170714957906,
+            0.05112763946503564
+          ],
+          "candidate_m": [
+            0.016465993755159912,
+            0.03908796271548245
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.016465993755159912,
+            0.03908796271548245
+          ],
+          "candidate_m": [
+            0.012404796788648005,
+            0.03212030056845609
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.02187347600245952,
+        0.05346983509766257
+      ],
+      "blindProposal_m": [
+        0.012341758847288633,
+        0.03390299173067203
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W051",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.04543987634068092,
+            0.09078922872212897
+          ],
+          "candidate_m": [
+            0.045093585363591274,
+            0.09063430685931148
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.04543987634068092,
+            0.09078922872212897
+          ],
+          "candidate_m": [
+            0.04552374645075665,
+            0.08963460251909924
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.04379487882714961,
+        0.08840262280871931
+      ],
+      "blindProposal_m": [
+        0.04317458391708816,
+        0.08594815282586381
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W052",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.026394445293876984,
+            0.0704377497632349
+          ],
+          "candidate_m": [
+            0.026525862807782394,
+            0.06996826738422024
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.026525862807782394,
+            0.06996826738422024
+          ],
+          "candidate_m": [
+            0.02671733978935845,
+            0.06938845663575013
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.02725112033810856,
+        0.06956046846802495
+      ],
+      "blindProposal_m": [
+        0.028880334556237387,
+        0.06907382434653009
+      ],
+      "rollback": true,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W053",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": true,
+          "previous_m": [
+            0.028746896547101955,
+            0.08709997343114309
+          ],
+          "candidate_m": [
+            0.02601820738965826,
+            0.07915694300878501
+          ]
+        },
+        {
+          "previous": "balanced",
+          "candidate": "smooth",
+          "accepted": true,
+          "previous_m": [
+            0.02601820738965826,
+            0.07915694300878501
+          ],
+          "candidate_m": [
+            0.024553927738886882,
+            0.07439068589725589
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.02869136257200519,
+        0.0874738475553453
+      ],
+      "blindProposal_m": [
+        0.02440473916755387,
+        0.07429341967045353
+      ],
+      "rollback": false,
+      "exported": "smooth"
+    },
+    {
+      "wall": "L2-W054",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.03948015074275518,
+            0.08216548852096048
+          ],
+          "candidate_m": [
+            0.03907071918081444,
+            0.08425236705630824
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.03948015074275518,
+            0.08216548852096048
+          ],
+          "candidate_m": [
+            0.03926973431875558,
+            0.08291749114712071
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.04140445407132123,
+        0.07887896797356
+      ],
+      "blindProposal_m": [
+        0.04140445407132123,
+        0.07887896797356
+      ],
+      "rollback": false,
+      "exported": "straight"
+    },
+    {
+      "wall": "L2-W055",
+      "rounds": [
+        {
+          "previous": "straight",
+          "candidate": "balanced",
+          "accepted": false,
+          "previous_m": [
+            0.03191487167035251,
+            0.08659975720713387
+          ],
+          "candidate_m": [
+            0.034770844536921794,
+            0.08392568692005074
+          ]
+        },
+        {
+          "previous": "straight",
+          "candidate": "smooth",
+          "accepted": false,
+          "previous_m": [
+            0.03191487167035251,
+            0.08659975720713387
+          ],
+          "candidate_m": [
+            0.034630314030162646,
+            0.08146302578895212
+          ]
+        }
+      ],
+      "blindBaseline_m": [
+        0.032726594869676426,
+        0.08473526072751071
+      ],
+      "blindProposal_m": [
+        0.032726594869676426,
+        0.08473526072751071
+      ],
+      "rollback": false,
+      "exported": "straight"
+    }
+  ],
+  "vision": null
+}
